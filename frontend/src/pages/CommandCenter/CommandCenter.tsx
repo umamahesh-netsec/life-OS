@@ -682,38 +682,6 @@ function CommandCenter() {
   }
 };
 
-    /* =====================================================
-       IMAGE
-    ===================================================== */
-
-    const reader =
-      new FileReader();
-
-    reader.onload = () => {
-      if (
-        typeof reader.result !==
-        'string'
-      ) {
-        return;
-      }
-
-      setBackgroundMedia({
-        type: 'image',
-        data: reader.result,
-        name: file.name,
-      });
-    };
-
-    reader.onerror = () => {
-      alert(
-        'Unable to read this image.',
-      );
-    };
-
-    reader.readAsDataURL(file);
-
-    event.target.value = '';
-  };
 
   /* =======================================================
      REMOVE BACKGROUND

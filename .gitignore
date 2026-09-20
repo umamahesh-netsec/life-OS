@@ -216,3 +216,93 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# =========================================================
+# LifeOS - Node / React / Vite
+# =========================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment files / secrets
+.env
+.env.*
+!.env.example
+
+# LifeOS sensitive files
+database password.txt
+**/database password.txt
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+**/coverage/
+
+# Vite
+.vite/
+**/.vite/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Local editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Local uploads / generated media
+uploads/
+**/uploads/
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Database / local secrets
+*password*
+*secret*
+*.key
+*.pem
+
+# Build output
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large accidental files
+frontend/framer-motion
+frontend/lucide-react
